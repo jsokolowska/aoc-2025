@@ -28,30 +28,8 @@ object Day02 extends App {
     if (id.length <= 1 || id.length %2 != 0) {
       return false
     }
-    id
     val halfSize = id.length / 2
     id.take(halfSize) == id.drop(halfSize)
-//    var i = 0
-//    while(i < halfSize){
-//      val prefix = id.take(i+1)
-//      val prefLen = prefix.length
-//      if(id.startsWith(prefix + prefix) ){
-//        if(prefLen * 2 == id.length){
-//          return true
-//        }else{
-//          if(isInvalid(id.drop(prefLen * 2))){
-//            return true
-//          }
-//        }
-//      }
-//      i = i+1 //else try a bigger prefix
-   // }
-    //false
-  }
-
-
-  def partTwo(): Unit = {
-
   }
 
   def isInvalidPartTwo(id: String): Boolean = {
@@ -77,7 +55,7 @@ object Day02 extends App {
     }
     false
   }
-  //solve(isInvalidPartOne)
+  solve(isInvalidPartOne)
   solve(isInvalidPartTwo)
 
 }
